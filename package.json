@@ -1,0 +1,14 @@
+{
+  "name": "bacnet-codex",
+  "version": "0.1.0",
+  "description": "BACnet Encoding Decoding Codex",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "BACnet"
+  ],
+  "author": "Tom Pacheco",
+  "license": "ISC"
+}
